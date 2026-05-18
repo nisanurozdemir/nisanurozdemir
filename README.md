@@ -1,11 +1,22 @@
 # Hi, I'm Nisanur 👋
 
-Industrial Engineering student interested in data analysis, business projects and digital entrepreneurship.
+I'm an Industrial Engineering student passionate about data analysis, digital products and entrepreneurship.
+
+Currently, I'm improving my skills in Excel, Python and GitHub while building projects focused on business analytics, productivity systems and creative digital ideas.
+
+I enjoy combining analytical thinking with creativity and documenting my learning journey through real projects.
 
 ## Currently Learning
 - Excel for Data Analysis
 - Python
 - Git & GitHub
+- Data Visualization
+
+## Interests
+- Business Analytics
+- Productivity Systems
+- Digital Product Ideas
+- Entrepreneurship
 
 ## Tools & Technologies
 
