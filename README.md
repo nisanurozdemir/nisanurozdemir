@@ -25,7 +25,10 @@ I enjoy combining analytical thinking with creativity and documenting my learnin
 </p>
 
 ## Projects
-Coming soon 🚀
+### 🚀 Highlighted Projects
+| Project Name | Description | Tech Stack | Live Demo |
+| :--- | :--- | :--- | :--- |
+| **📊 FinLitSim Pro** | An interactive, web-based asset allocation and portfolio management simulation featuring an AI Robo-Advisor logic to train users on risk management under dynamic macroeconomic and inflation conditions. | `JavaScript (ES6+)`, `HTML5`, `CSS3` | [🎮 Play Simulation](https://nisanurozdemir.github.io/Financial-Literacy-Game/) |
 
 ## GitHub Stats
 
